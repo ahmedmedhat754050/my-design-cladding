@@ -1,18 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ahmedmedhat754050.github.io/my-design-cladding/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/cladding-facade-shop-tabiey-3d.jpg</image:loc>
+      <image:title>تصميم واجهة كلادينج محل تجاري مودرن مع بديل الخشب وحروف بارزة 3D</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/medical-clinic-building-cladding-cnc-3d.jpg</image:loc>
+      <image:title>تصميم واجهة كلادينج مبنى عيادات طبية مع تفريغ CNC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/jewelry-shop-gold-alucobond-cladding-3d.jpg</image:loc>
+      <image:title>تصميم واجهة كلادينج ألكوبوند ذهبي وأسود لمحل مجوهرات</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/exhibition-booth-design-konn-wood-3d.jpg</image:loc>
+      <image:title>تصميم بوث معرض خشبي فاخر KONN Exhibition Booth 3D</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ahmedmedhat754050.github.io/my-design-cladding/cladding-facades.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/mobile-store-black-gold-cladding-facade.jpg</image:loc>
+      <image:title>تصميم واجهة كلادينج محل موبايلات وإلكترونيات أسود وذهبي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/advertising-agency-cladding-signage-cnc.jpg</image:loc>
+      <image:title>تصميم يافطة وواجهة كلادينج مع بانوه تفريغ CNC مضيء</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/mobile-shop-signage-cladding-facade-3d.jpg</image:loc>
+      <image:title>تصميم واجهة كلادينج ويافطة محل موبايلات 3D</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/supermarket-exterior-cladding-facade-3d.jpg</image:loc>
+      <image:title>تصميم واجهة كلادينج سوبر ماركت وهايبر ماركت 3D</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/agency-showroom-grey-cyan-cladding-3d.jpg</image:loc>
+      <image:title>تصميم واجهة كلادينج معرض وتوكيل تجاري 3D</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/commercial-building-cladding-facade-3d.jpg</image:loc>
+      <image:title>تصميم واجهة كلادينج مبنى تجاري وإداري متكامل</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/modern-tower-building-cladding-3d-design.jpg</image:loc>
+      <image:title>تصميم واجهة مبنى كلادينج وزجاج استركشر 3D</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ahmedmedhat754050.github.io/my-design-cladding/exhibition-booths-cnc.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/medical-exhibition-booth-stand-design-3d.jpg</image:loc>
+      <image:title>تصميم بوث معارض طبية وشركات Care Medical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/industrial-exhibition-booth-saudi-arabia.jpg</image:loc>
+      <image:title>تصميم جناح وبوث معارض صناعية بالسعودية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/saudi-outdoor-event-tent-design-3d.jpg</image:loc>
+      <image:title>تصميم فعالية خارجية ومجالس بالسعودية 3D</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedmedhat754050.github.io/my-design-cladding/images/hail-event-stage-gate-design-saudi-3d.jpg</image:loc>
+      <image:title>تصميم مسرح وبوابة فعالية حائل بالسعودية 3D</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedmedhat754050.github.io/my-design-cladding/cladding-design-guide.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
   </url>
 </urlset>
