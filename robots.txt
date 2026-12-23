@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedmedhat754050.github.io/my-design-cladding/sitemap.xml
